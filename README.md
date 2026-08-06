@@ -107,7 +107,7 @@ Computer Science & Engineering student · Competitive Programmer · Embedded Sys
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iqbalhasanshanto-dev&layout=compact&theme=graywhite&hide_border=true" alt="Top Languages" width="400" />
+<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iqbalhasanshanto-dev&layout=compact&theme=graywhite&hide_border=true" alt="Top Languages" width="400" /> -->
 
 </div>
 
