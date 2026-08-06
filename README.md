@@ -97,7 +97,7 @@ Computer Science & Engineering student · Competitive Programmer · Embedded Sys
 
 <p align="center">Click above to check out my problem-solving journey on Codeforces.</p>
 
-<br>
+<!-- <br>
 
 ## GitHub Activity
 
@@ -109,7 +109,7 @@ Computer Science & Engineering student · Competitive Programmer · Embedded Sys
 
 <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iqbalhasanshanto-dev&layout=compact&theme=graywhite&hide_border=true" alt="Top Languages" width="400" /> -->
 
-</div>
+<!-- </div> -->
 
 <br>
 
