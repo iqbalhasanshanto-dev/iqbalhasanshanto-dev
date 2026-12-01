@@ -17,11 +17,11 @@
 
 ### `01 // ABOUT ME`
 
-- 🎓 **Education:** Computer Science & Engineering undergraduate at **Varendra University**, Rajshahi, Bangladesh
-- 💻 **Leadership:** Publicity & IT Secretary at **Varendra University Programming Club (VUPC)**
-- 🏆 **Problem Solving:** Competitive programmer on **Codeforces** (`md_iqbal_hasan_`) & regional contests with **Team OG_Nexus**
-- 🚀 **What I Do:** Build open-source AI tools, cross-platform apps, and smart hardware prototypes
-- 🔭 **Off-Screen:** Astrophotography enthusiast capturing star trails and Moon phases
+- **Education:** Computer Science & Engineering undergraduate at **Varendra University**, Rajshahi, Bangladesh
+- **Leadership:** Publicity & IT Secretary at **Varendra University Programming Club (VUPC)**
+- **Problem Solving:** Competitive programmer on **Codeforces** (`md_iqbal_hasan_`) & regional contests with **Team OG_Nexus**
+- **What I Do:** Build open-source AI tools, cross-platform apps, and smart hardware prototypes
+- **Off-Screen:** Astrophotography enthusiast capturing star trails and Moon phases
 
 ---
 
@@ -30,38 +30,48 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎙️ <a href="https://github.com/iqbalhasanshanto/Spokn">Spokn</a> <code>Open Source • macOS</code></h4>
+      <h4>Spokn &nbsp;<code>Open Source • macOS</code></h4>
       <p>A 100% offline voice-to-text app for Mac that runs locally on Apple Silicon with zero cloud uploads or subscriptions.</p>
+      <p>
+        <a href="https://github.com/iqbalhasanshanto-dev/Sopkn"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Spokn Repo" /></a>
+      </p>
       <code>Python</code> <code>MLX Whisper</code> <code>macOS</code>
     </td>
     <td width="50%" valign="top">
-      <h4>🛰️ TerraMatch <code>NASA Space Apps Challenge</code></h4>
+      <h4>TerraMatch &nbsp;<code>NASA Space Apps Challenge</code></h4>
       <p>A space-exploration web app built for the NASA Space Apps Challenge that finds places on Earth matching the terrain and climate of the Moon and Mars.</p>
+      <p>
+        <a href="https://github.com/iqbalhasanshanto-dev/Demo_TerraMatch"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" alt="TerraMatch Repo" /></a>
+      </p>
       <code>React</code> <code>TypeScript</code> <code>NASA Open Data</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>💰 Centra <code>Personal Finance</code></h4>
-      <p>A clean, cross-platform expense tracker designed to log daily spending, manage budgets, and visualize finances effortlessly.</p>
+      <h4>Centra &nbsp;<code>Personal Finance • Web &amp; App</code></h4>
+      <p>A clean, cross-platform expense tracker available on web and mobile to log daily spending, manage budgets, and visualize finances effortlessly.</p>
+      <p>
+        <a href="https://usecentra.vercel.app/"><img src="https://img.shields.io/badge/Live-Web_App-09090B?style=flat-square&logo=vercel&logoColor=C6FF3D" alt="Centra Web App" /></a>
+        <a href="https://try-centra.netlify.app/"><img src="https://img.shields.io/badge/Launch-Website_%26_App-09090B?style=flat-square&logo=netlify&logoColor=22D3EE" alt="Centra Launch Page" /></a>
+        <a href="https://github.com/iqbalhasanshanto-dev/fintech-centra"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Centra Repo" /></a>
+      </p>
       <code>React</code> <code>TypeScript</code> <code>Supabase</code>
     </td>
     <td width="50%" valign="top">
-      <h4>🩺 ClearSign <code>AI Health Tool</code></h4>
-      <p>An AI assistant that scans handwritten medical prescriptions and lab reports and explains them in simple, everyday language.</p>
-      <code>Next.js</code> <code>TypeScript</code> <code>Gemini AI</code>
+      <h4>VUPC Official Website &nbsp;<code>Live Production</code></h4>
+      <p>The official web portal for the Varendra University Programming Club, built to showcase contests, events, and club members.</p>
+      <p>
+        <a href="https://vupc-official-web.vercel.app"><img src="https://img.shields.io/badge/Live-Website-09090B?style=flat-square&logo=vercel&logoColor=C6FF3D" alt="VUPC Live Site" /></a>
+        <a href="https://github.com/Siam-Roshid/vupc-official-web"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" alt="VUPC Repo" /></a>
+      </p>
+      <code>React</code> <code>Tailwind CSS</code> <code>Vercel</code>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🤟 EqualVoice <code>AI + Hardware</code></h4>
+    <td colspan="2" valign="top">
+      <h4>EqualVoice &nbsp;<code>AI + Hardware</code></h4>
       <p>A smart wearable and mobile system that translates sign language gestures into spoken words and emotional tone in real time.</p>
       <code>ESP32</code> <code>Flutter</code> <code>MediaPipe</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌐 <a href="https://vupc-official-web.vercel.app">VUPC Official Website</a> <code>Live Production</code></h4>
-      <p>The official web portal for the Varendra University Programming Club, built to showcase contests, events, and club members.</p>
-      <code>React</code> <code>Tailwind CSS</code> <code>Vercel</code>
     </td>
   </tr>
 </table>
@@ -85,16 +95,20 @@
 <div align="center">
 
 [![Codeforces](https://img.shields.io/badge/Codeforces-md__iqbal__hasan__-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/md_iqbal_hasan_)
-![Codeforces Rating](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Dmd_iqbal_hasan_&query=%24.result%5B0%5D.rating&label=Rating&color=C6FF3D&labelColor=09090B&style=flat-square)
-![Codeforces Rank](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Dmd_iqbal_hasan_&query=%24.result%5B0%5D.rank&label=Rank&color=22D3EE&labelColor=09090B&style=flat-square)
 
 <br/>
 
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=iqbalhasanshanto-dev&show_icons=true&include_all_commits=true&count_private=true&bg_color=09090B&border_color=27272A&title_color=C6FF3D&icon_color=22D3EE&text_color=D4D4D8&ring_color=C6FF3D" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=iqbalhasanshanto-dev&layout=compact&include_all_commits=true&count_private=true&bg_color=09090B&border_color=27272A&title_color=C6FF3D&text_color=D4D4D8" alt="Top Languages" />
+<img height="165" src="https://streak-stats.demolab.com/?user=iqbalhasanshanto-dev&hide_border=false&background=09090B&border=27272A&ring=C6FF3D&fire=C6FF3D&currStreakLabel=22D3EE&sideLabels=D4D4D8&currStreakNum=FAFAFA&sideNums=FAFAFA&dates=71717A" alt="GitHub Streak" />
+<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=iqbalhasanshanto-dev&layout=compact&hide_border=false&include_all_commits=true&count_private=true&bg_color=09090B&border_color=27272A&title_color=C6FF3D&text_color=D4D4D8" alt="Top Languages" />
+
+</div>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=iqbalhasanshanto-dev&background=09090B&border=27272A&ring=C6FF3D&fire=C6FF3D&currStreakLabel=22D3EE&sideLabels=D4D4D8&currStreakNum=FAFAFA&sideNums=FAFAFA&dates=71717A" alt="GitHub Streak" />
-
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iqbalhasanshanto-dev/iqbalhasanshanto-dev/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iqbalhasanshanto-dev/iqbalhasanshanto-dev/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/iqbalhasanshanto-dev/iqbalhasanshanto-dev/output/github-snake-dark.svg" />
+  </picture>
 </div>
