@@ -3,41 +3,49 @@
 </div>
 
 <div align="center">
+  <p>
+    <img src="https://api.iconify.design/lucide/code-2.svg?color=%23C6FF3D" width="16" height="16" align="absmiddle" />
+    <strong> Full-Stack Developer</strong> &nbsp;&bull;&nbsp;
+    <img src="https://api.iconify.design/lucide/cpu.svg?color=%2322D3EE" width="16" height="16" align="absmiddle" />
+    <strong> AI &amp; Embedded Systems</strong> &nbsp;&bull;&nbsp;
+    <img src="https://api.iconify.design/lucide/trophy.svg?color=%23C6FF3D" width="16" height="16" align="absmiddle" />
+    <strong> Competitive Programmer</strong>
+  </p>
+  <p><code>Turning ideas into offline-first tools &amp; scalable software — one commit at a time.</code></p>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=C6FF3D&center=true&vCenter=true&width=600&lines=CSE+Undergrad+%26+Full-Stack+Developer;Building+Offline+AI+Tools+%26+Cross-Platform+Apps;NASA+Space+Apps+Challenge+Project+Lead;Competitive+Programmer+%40+Codeforces" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=3000&pause=1000&color=C6FF3D&center=true&vCenter=true&width=600&lines=Founder+%40+Nexus+%E2%80%A2+CSE+Undergrad+%40+Varendra+University;Building+Offline+AI+Tools+%26+Cross-Platform+Apps;NASA+Space+Apps+Challenge+Project+Lead;Publicity+%26+IT+Secretary+%40+VUPC" alt="Typing SVG" />
   </a>
   <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=iqbalhasanshanto-dev&style=flat-square&color=84cc16&label=PROFILE+VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/iqbalhasanshanto-dev?style=flat-square&color=22D3EE&labelColor=18181B&label=FOLLOWERS" alt="Followers" />
-  <img src="https://img.shields.io/badge/FOCUS-FULL--STACK_%26_AI-C6FF3D?style=flat-square&labelColor=18181B" alt="Focus" />
+  <img src="https://komarev.com/ghpvc/?username=iqbalhasanshanto-dev&style=for-the-badge&color=84cc16&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/iqbalhasanshanto-dev?style=for-the-badge&color=22D3EE&labelColor=18181B&label=FOLLOWERS" alt="Followers" />
+  <img src="https://img.shields.io/badge/FOCUS-FULL--STACK_%26_AI-C6FF3D?style=for-the-badge&labelColor=18181B" alt="Focus" />
 </div>
 
 ---
 
-### `01 // ABOUT ME`
+<h2><img src="https://api.iconify.design/lucide/user.svg?color=%23C6FF3D" width="20" height="20" align="absmiddle" />&nbsp; About Me</h2>
 
-<table>
-  <tr>
-    <td width="62%" valign="middle">
-      <p>I'm <strong>Md. Iqbal Hasan (Shanto)</strong> — a Computer Science &amp; Engineering undergraduate, full-stack developer, and founder of <strong>Nexus</strong> from Bangladesh.</p>
-      <ul>
-        <li><strong>Education:</strong> B.Sc. in CSE at <strong>Varendra University</strong>, Rajshahi</li>
-        <li><strong>Company:</strong> Founder at <strong>Nexus</strong></li>
-        <li><strong>Leadership:</strong> Publicity &amp; IT Secretary at <strong>VUPC</strong></li>
-        <li><strong>Problem Solving:</strong> Competitive programmer on <strong>Codeforces</strong> (<code>md_iqbal_hasan_</code>) &amp; <strong>Team OG_Nexus</strong></li>
-        <li><strong>Building:</strong> Offline AI utilities, cross-platform apps, and embedded hardware</li>
-        <li><strong>Off-Screen:</strong> Astrophotography — star trails and Moon phases</li>
-      </ul>
-    </td>
-    <td width="38%" align="center" valign="middle">
-      <img src="./assets/orbit-box.svg" width="270" alt="Animated Geometric Cube" />
-    </td>
-  </tr>
-</table>
+<img align="right" src="./assets/hud-cube.gif" width="310" alt="3D HUD Cube" />
+
+I'm **Md. Iqbal Hasan**, also known as **Shanto** — a Computer Science & Engineering undergraduate, full-stack & AI systems developer, and founder of **Nexus** from Bangladesh.
+
+- <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23C6FF3D" width="14" height="14" align="absmiddle" /> Studying **B.Sc. in Computer Science & Engineering** at **Varendra University**, Rajshahi
+- <img src="https://api.iconify.design/lucide/building-2.svg?color=%2322D3EE" width="14" height="14" align="absmiddle" /> Founder at **Nexus** — crafting clean, practical software products
+- <img src="https://api.iconify.design/lucide/wrench.svg?color=%23C6FF3D" width="14" height="14" align="absmiddle" /> Currently building **Spokn** (offline macOS dictation) & **Centra** (cross-platform finance app)
+- <img src="https://api.iconify.design/lucide/users.svg?color=%2322D3EE" width="14" height="14" align="absmiddle" /> Serving as **Publicity & IT Secretary** at **Varendra University Programming Club (VUPC)**
+- <img src="https://api.iconify.design/lucide/orbit.svg?color=%23C6FF3D" width="14" height="14" align="absmiddle" /> Led a 6-member team in the **NASA Space Apps Challenge** building **TerraMatch**
+- <img src="https://api.iconify.design/lucide/trophy.svg?color=%2322D3EE" width="14" height="14" align="absmiddle" /> Competing on **Codeforces** (`md_iqbal_hasan_`) & regional contests with **Team OG_Nexus**
+- <img src="https://api.iconify.design/lucide/code-2.svg?color=%23C6FF3D" width="14" height="14" align="absmiddle" /> Working with **Next.js, React, TypeScript, Flutter, Python, Supabase & Prisma**
+- <img src="https://api.iconify.design/lucide/cpu.svg?color=%2322D3EE" width="14" height="14" align="absmiddle" /> Prototyping embedded AI hardware with **ESP32, Arduino Nano & I2S audio**
+- <img src="https://api.iconify.design/lucide/book-open.svg?color=%23C6FF3D" width="14" height="14" align="absmiddle" /> Deepening **C++ algorithms, systems architecture & local ML inference**
+- <img src="https://api.iconify.design/lucide/sparkles.svg?color=%2322D3EE" width="14" height="14" align="absmiddle" /> Off-screen: Shooting deep-sky **astrophotography** — star trails & lunar cycles
+- <img src="https://api.iconify.design/lucide/mail.svg?color=%23C6FF3D" width="14" height="14" align="absmiddle" /> Reach me at [mdiqbalhasan.dev@gmail.com](mailto:mdiqbalhasan.dev@gmail.com)
+
+<br clear="right" />
 
 ---
 
-### `02 // CONNECT`
+<h2><img src="https://api.iconify.design/lucide/globe.svg?color=%23C6FF3D" width="20" height="20" align="absmiddle" />&nbsp; Connect With Me</h2>
 
 <div align="center">
   <a href="https://iqbalhassan-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-iqbalhassan--portfolio.netlify.app-09090B?style=for-the-badge&logo=netlify&logoColor=C6FF3D" alt="Portfolio" /></a>
@@ -50,7 +58,7 @@
 
 ---
 
-### `03 // TECH STACK & TOOLS`
+<h2><img src="https://api.iconify.design/lucide/layers.svg?color=%23C6FF3D" width="20" height="20" align="absmiddle" />&nbsp; Tech Stack &amp; Tools</h2>
 
 <div align="center">
   <p><strong>Programming Languages</strong></p>
@@ -68,7 +76,7 @@
 
 ---
 
-### `04 // WHAT I BUILD`
+<h2><img src="https://api.iconify.design/lucide/boxes.svg?color=%23C6FF3D" width="20" height="20" align="absmiddle" />&nbsp; What I Build</h2>
 
 ```text
 AI & Desktop Utilities                 Web & Fintech Platforms
@@ -87,7 +95,10 @@ Embedded & Smart Hardware              Competitive Programming & Community
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>Spokn &nbsp;<code>Open Source • macOS</code></h4>
+      <h4>
+        <img src="https://api.iconify.design/lucide/mic.svg?color=%23C6FF3D" width="15" height="15" align="absmiddle" />
+        &nbsp;Spokn &nbsp;<code>Open Source • macOS</code>
+      </h4>
       <p>100% offline voice-to-text app for Mac running locally on Apple Silicon with zero cloud uploads or subscriptions.</p>
       <p>
         <a href="https://github.com/iqbalhasanshanto-dev/Sopkn"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Spokn Repo" /></a>
@@ -95,7 +106,10 @@ Embedded & Smart Hardware              Competitive Programming & Community
       <code>Python</code> <code>MLX Whisper</code> <code>macOS</code>
     </td>
     <td width="50%" valign="top">
-      <h4>TerraMatch &nbsp;<code>NASA Space Apps</code></h4>
+      <h4>
+        <img src="https://api.iconify.design/lucide/orbit.svg?color=%2322D3EE" width="15" height="15" align="absmiddle" />
+        &nbsp;TerraMatch &nbsp;<code>NASA Space Apps</code>
+      </h4>
       <p>Space-exploration web app built for the NASA Space Apps Challenge to find locations on Earth matching Moon and Mars conditions.</p>
       <p>
         <a href="https://github.com/iqbalhasanshanto-dev/Demo_TerraMatch"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" alt="TerraMatch Repo" /></a>
@@ -105,7 +119,10 @@ Embedded & Smart Hardware              Competitive Programming & Community
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>Centra &nbsp;<code>Personal Finance • Web &amp; App</code></h4>
+      <h4>
+        <img src="https://api.iconify.design/lucide/wallet.svg?color=%23C6FF3D" width="15" height="15" align="absmiddle" />
+        &nbsp;Centra &nbsp;<code>Personal Finance • Web &amp; App</code>
+      </h4>
       <p>Clean cross-platform expense tracker available on web and mobile to log daily spending, manage budgets, and visualize finances.</p>
       <p>
         <a href="https://usecentra.vercel.app/"><img src="https://img.shields.io/badge/Live-Web_App-09090B?style=flat-square&logo=vercel&logoColor=C6FF3D" alt="Centra Web App" /></a>
@@ -115,7 +132,10 @@ Embedded & Smart Hardware              Competitive Programming & Community
       <code>React</code> <code>TypeScript</code> <code>Supabase</code>
     </td>
     <td width="50%" valign="top">
-      <h4>VUPC Official Website &nbsp;<code>Live Production</code></h4>
+      <h4>
+        <img src="https://api.iconify.design/lucide/terminal.svg?color=%2322D3EE" width="15" height="15" align="absmiddle" />
+        &nbsp;VUPC Official Website &nbsp;<code>Live Production</code>
+      </h4>
       <p>Official web portal for the Varendra University Programming Club showcasing contests, events, and club members.</p>
       <p>
         <a href="https://vupc-official-web.vercel.app"><img src="https://img.shields.io/badge/Live-Website-09090B?style=flat-square&logo=vercel&logoColor=C6FF3D" alt="VUPC Live Site" /></a>
@@ -126,7 +146,10 @@ Embedded & Smart Hardware              Competitive Programming & Community
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h4>EqualVoice &nbsp;<code>AI + Hardware</code></h4>
+      <h4>
+        <img src="https://api.iconify.design/lucide/cpu.svg?color=%23C6FF3D" width="15" height="15" align="absmiddle" />
+        &nbsp;EqualVoice &nbsp;<code>AI + Hardware</code>
+      </h4>
       <p>Smart wearable and mobile system that translates sign language gestures into spoken words and emotional tone in real time.</p>
       <code>ESP32</code> <code>Flutter</code> <code>MediaPipe</code>
     </td>
@@ -135,7 +158,7 @@ Embedded & Smart Hardware              Competitive Programming & Community
 
 ---
 
-### `05 // MY JOURNEY`
+<h2><img src="https://api.iconify.design/lucide/compass.svg?color=%23C6FF3D" width="20" height="20" align="absmiddle" />&nbsp; My Journey</h2>
 
 ```text
 CSE @ VU ── Started B.Sc. in Computer Science & Engineering at Varendra University
@@ -152,7 +175,7 @@ CSE @ VU ── Started B.Sc. in Computer Science & Engineering at Varendra Univ
 
 ---
 
-### `06 // DEVELOPER MINDSET`
+<h2><img src="https://api.iconify.design/lucide/terminal.svg?color=%23C6FF3D" width="20" height="20" align="absmiddle" />&nbsp; Developer Mindset</h2>
 
 ```ts
 const shanto = {
@@ -169,7 +192,7 @@ const shanto = {
 
 ---
 
-### `07 // GITHUB ANALYTICS`
+<h2><img src="https://api.iconify.design/lucide/activity.svg?color=%23C6FF3D" width="20" height="20" align="absmiddle" />&nbsp; GitHub Analytics</h2>
 
 <div align="center">
   <img height="165" src="https://streak-stats.demolab.com/?user=iqbalhasanshanto-dev&hide_border=false&background=09090B&border=27272A&ring=C6FF3D&fire=C6FF3D&currStreakLabel=22D3EE&sideLabels=D4D4D8&currStreakNum=FAFAFA&sideNums=FAFAFA&dates=71717A" alt="GitHub Streak" />
@@ -188,7 +211,7 @@ const shanto = {
 
 ---
 
-### `08 // OPEN TO COLLABORATIONS`
+<h2><img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%23C6FF3D" width="20" height="20" align="absmiddle" />&nbsp; Open to Collaborations</h2>
 
 <div align="center">
   <code>Open-Source AI</code> &nbsp;·&nbsp;
