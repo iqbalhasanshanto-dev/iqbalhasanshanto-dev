@@ -1,126 +1,100 @@
 <div align="center">
 
-# Hi, I'm Shanto 👋
+# Md. Iqbal Hasan (Shanto)
 
-Computer Science & Engineering student · Competitive Programmer · Embedded Systems & Web Dev
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=C6FF3D&center=true&vCenter=true&width=600&lines=CSE+Student+%26+Full-Stack+Developer;Building+Offline+AI+Tools+%26+Web+Apps;NASA+Space+Apps+Challenge+Project+Lead;Competitive+Programmer+%40+Codeforces)](https://git.io/typing-svg)
 
-</div>
-
-<br>
-
-## About Me
-
-- 🎓 CSE student at **Varendra University**, Rajshahi, Bangladesh
-- 🏆 Competitive programmer on **Codeforces**
-- 🔧 Building across embedded systems, AI, and the web
-- 🌱 Currently deepening my C++ and data structures & algorithms
-
-<br>
-
-## Tech Stack
-
-**Languages**
-
-<div align="center">
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Terminal](https://img.shields.io/badge/Terminal-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+[![Portfolio](https://img.shields.io/badge/Portfolio-iqbalhassan--portfolio.netlify.app-09090B?style=flat-square&logo=netlify&logoColor=C6FF3D)](https://iqbalhassan-portfolio.netlify.app)
+[![GitHub](https://img.shields.io/badge/GitHub-iqbalhasanshanto--dev-09090B?style=flat-square&logo=github&logoColor=white)](https://github.com/iqbalhasanshanto-dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-iqbal-hasan-7343b6406/)
+[![Facebook](https://img.shields.io/badge/Facebook-iqbal.hasan.shantoo-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/iqbal.hasan.shantoo)
+[![Instagram](https://img.shields.io/badge/Instagram-@iqbal__hasan__shanto-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/iqbal_hasan_shanto/)
+[![Email](https://img.shields.io/badge/Email-mdiqbalhasan.dev@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mdiqbalhasan.dev@gmail.com)
 
 </div>
 
-**Hosting & Deployment**
+---
+
+### `01 // ABOUT ME`
+
+- 🎓 **Education:** Computer Science & Engineering undergraduate at **Varendra University**, Rajshahi, Bangladesh
+- 💻 **Leadership:** Publicity & IT Secretary at **Varendra University Programming Club (VUPC)**
+- 🏆 **Problem Solving:** Competitive programmer on **Codeforces** (`md_iqbal_hasan_`) & regional contests with **Team OG_Nexus**
+- 🚀 **What I Do:** Build open-source AI tools, cross-platform apps, and smart hardware prototypes
+- 🔭 **Off-Screen:** Astrophotography enthusiast capturing star trails and Moon phases
+
+---
+
+### `02 // FEATURED PROJECTS`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎙️ <a href="https://github.com/iqbalhasanshanto/Spokn">Spokn</a> <code>Open Source • macOS</code></h4>
+      <p>A 100% offline voice-to-text app for Mac that runs locally on Apple Silicon with zero cloud uploads or subscriptions.</p>
+      <code>Python</code> <code>MLX Whisper</code> <code>macOS</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛰️ TerraMatch <code>NASA Space Apps Challenge</code></h4>
+      <p>A space-exploration web app built for the NASA Space Apps Challenge that finds places on Earth matching the terrain and climate of the Moon and Mars.</p>
+      <code>React</code> <code>TypeScript</code> <code>NASA Open Data</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>💰 Centra <code>Personal Finance</code></h4>
+      <p>A clean, cross-platform expense tracker designed to log daily spending, manage budgets, and visualize finances effortlessly.</p>
+      <code>React</code> <code>TypeScript</code> <code>Supabase</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🩺 ClearSign <code>AI Health Tool</code></h4>
+      <p>An AI assistant that scans handwritten medical prescriptions and lab reports and explains them in simple, everyday language.</p>
+      <code>Next.js</code> <code>TypeScript</code> <code>Gemini AI</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🤟 EqualVoice <code>AI + Hardware</code></h4>
+      <p>A smart wearable and mobile system that translates sign language gestures into spoken words and emotional tone in real time.</p>
+      <code>ESP32</code> <code>Flutter</code> <code>MediaPipe</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌐 <a href="https://vupc-official-web.vercel.app">VUPC Official Website</a> <code>Live Production</code></h4>
+      <p>The official web portal for the Varendra University Programming Club, built to showcase contests, events, and club members.</p>
+      <code>React</code> <code>Tailwind CSS</code> <code>Vercel</code>
+    </td>
+  </tr>
+</table>
+
+---
+
+### `03 // TECH STACK & HARDWARE`
+
+| Category | Tools & Technologies |
+| :--- | :--- |
+| **Languages** | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Bash](https://img.shields.io/badge/Terminal-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
+| **Frameworks** | ![Next.js](https://img.shields.io/badge/Next.js-09090B?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |
+| **Data & Cloud** | ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) |
+| **Hardware & Media** | ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) |
+| **Design & VCS** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Lightroom](https://img.shields.io/badge/Lightroom-31A8FF?style=flat-square&logo=adobelightroom&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
+
+---
+
+### `04 // COMPETITIVE PROGRAMMING & STATS`
 
 <div align="center">
 
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+[![Codeforces](https://img.shields.io/badge/Codeforces-md__iqbal__hasan__-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/md_iqbal_hasan_)
+![Codeforces Rating](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Dmd_iqbal_hasan_&query=%24.result%5B0%5D.rating&label=Rating&color=C6FF3D&labelColor=09090B&style=flat-square)
+![Codeforces Rank](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Dmd_iqbal_hasan_&query=%24.result%5B0%5D.rank&label=Rank&color=22D3EE&labelColor=09090B&style=flat-square)
 
-</div>
+<br/>
 
-**Design**
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=iqbalhasanshanto-dev&show_icons=true&include_all_commits=true&count_private=true&bg_color=09090B&border_color=27272A&title_color=C6FF3D&icon_color=22D3EE&text_color=D4D4D8&ring_color=C6FF3D" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=iqbalhasanshanto-dev&layout=compact&include_all_commits=true&count_private=true&bg_color=09090B&border_color=27272A&title_color=C6FF3D&text_color=D4D4D8" alt="Top Languages" />
 
-<div align="center">
+<br/>
 
-![Lightroom](https://img.shields.io/badge/Lightroom-31A8FF?style=flat-square&logo=adobelightroom&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-</div>
-
-**CI/CD & VCS**
-
-<div align="center">
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-</div>
-
-**Hardware & Tools**
-
-<div align="center">
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
-
-</div>
-
-<br>
-
-## What I'm Building
-
-**Hardware**
-- 🤟 **EqualVoice** — an AI-powered wearable that translates sign language into human language, capturing human emotion in real time
-
-**Software**
-- 🌐 **VUPC Website** — official website for the Varendra University Programming Club
-- 🩺 **Clearsign** — transcribes handwritten prescriptions into human-understandable language
-- 💰 **Centra** — a personal expense tracker app
-
-<br>
-
-## Competitive Programming
-
-<div align="center">
-
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/md_iqbal_hasan_)
-
-</div>
-
-<p align="center">Click above to check out my problem-solving journey on Codeforces.</p>
-
-<!-- <br>
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=iqbalhasanshanto-dev&theme=graywhite&hide_border=true" alt="GitHub Streak Stats" />
-
-<br>
-
-<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iqbalhasanshanto-dev&layout=compact&theme=graywhite&hide_border=true" alt="Top Languages" width="400" /> -->
-
-<!-- </div> -->
-
-<br>
-
-## Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/iqbalhasanshanto-dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-iqbal-hasan-7343b6406/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/iqbal.hasan.shantoo)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/iqbal_hasan_shanto/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mdiqbalhasan.dev@gmail.com)
+<img src="https://streak-stats.demolab.com/?user=iqbalhasanshanto-dev&background=09090B&border=27272A&ring=C6FF3D&fire=C6FF3D&currStreakLabel=22D3EE&sideLabels=D4D4D8&currStreakNum=FAFAFA&sideNums=FAFAFA&dates=71717A" alt="GitHub Streak" />
 
 </div>
