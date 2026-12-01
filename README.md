@@ -1,6 +1,8 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:1B2E0D,100:083344&height=210&section=header&text=Md.%20Iqbal%20Hasan%20(Shanto)&fontSize=36&fontColor=FAFAFA&animation=fadeIn&fontAlignY=38&desc=NEXUS&descAlignY=58&descSize=16" alt="Md. Iqbal Hasan (Shanto) - Nexus" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:111827,100:09090B&height=200&section=header&text=Md.%20Iqbal%20Hasan%20(Shanto)&fontSize=36&fontColor=FAFAFA&animation=fadeIn&fontAlignY=36&desc=NEXUS&descColor=C6FF3D&descAlignY=58&descSize=17" alt="Md. Iqbal Hasan (Shanto) - Nexus" />
 </div>
+
+<br/>
 
 <div align="center">
   <p>
@@ -11,35 +13,38 @@
     <img src="https://api.iconify.design/lucide/trophy.svg?color=%23C6FF3D" width="16" height="16" align="absmiddle" />
     <strong> Competitive Programmer</strong>
   </p>
+
   <p><code>Turning ideas into offline-first tools &amp; scalable software — one commit at a time.</code></p>
+
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=3000&pause=1000&color=C6FF3D&center=true&vCenter=true&width=600&lines=Founder+%40+Nexus+%E2%80%A2+CSE+Undergrad+%40+Varendra+University;Building+Offline+AI+Tools+%26+Cross-Platform+Apps;NASA+Space+Apps+Challenge+Project+Lead;Publicity+%26+IT+Secretary+%40+VUPC" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=3000&pause=1000&color=C6FF3D&center=true&vCenter=true&width=740&lines=Founder+%40+Nexus+%E2%80%A2+CSE+Undergrad+%40+Varendra+University;Building+Outpost+%26+Cross-Platform+AI+Software;NASA+Space+Apps+Challenge+Project+Lead;Publicity+%26+IT+Secretary+%40+VUPC" alt="Typing SVG" />
   </a>
+
   <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=iqbalhasanshanto-dev&style=for-the-badge&color=84cc16&label=PROFILE+VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/iqbalhasanshanto-dev?style=for-the-badge&color=22D3EE&labelColor=18181B&label=FOLLOWERS" alt="Followers" />
-  <img src="https://img.shields.io/badge/FOCUS-FULL--STACK_%26_AI-C6FF3D?style=for-the-badge&labelColor=18181B" alt="Focus" />
+
+  <img src="https://komarev.com/ghpvc/?username=iqbalhasanshanto-dev&style=for-the-badge&color=1E293B&labelColor=09090B&label=PROFILE+VIEWS" alt="Profile Views" />
+  &nbsp;
+  <img src="https://img.shields.io/github/followers/iqbalhasanshanto-dev?style=for-the-badge&color=1E293B&labelColor=09090B&label=FOLLOWERS" alt="Followers" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/FOCUS-FULL--STACK_%26_AI-1E293B?style=for-the-badge&labelColor=09090B" alt="Focus" />
 </div>
+
+<br/>
 
 ---
 
 <h2><img src="https://api.iconify.design/lucide/user.svg?color=%23C6FF3D" width="20" height="20" align="absmiddle" />&nbsp; About Me</h2>
 
-<img align="right" src="./assets/hud-cube.gif" width="310" alt="3D HUD Cube" />
+<img align="right" src="./assets/hud-cube.gif" width="300" alt="3D HUD Cube" />
 
-I'm **Md. Iqbal Hasan**, also known as **Shanto** — a Computer Science & Engineering undergraduate, full-stack & AI systems developer, and founder of **Nexus** from Bangladesh.
+I'm **Md. Iqbal Hasan**, also known as **Shanto** — a Computer Science & Engineering undergraduate, full-stack & AI developer, and founder of **Nexus** from Bangladesh.
 
 - <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23C6FF3D" width="14" height="14" align="absmiddle" /> Studying **B.Sc. in Computer Science & Engineering** at **Varendra University**, Rajshahi
 - <img src="https://api.iconify.design/lucide/building-2.svg?color=%2322D3EE" width="14" height="14" align="absmiddle" /> Founder at **Nexus** — crafting clean, practical software products
-- <img src="https://api.iconify.design/lucide/wrench.svg?color=%23C6FF3D" width="14" height="14" align="absmiddle" /> Currently building **Spokn** (offline macOS dictation) & **Centra** (cross-platform finance app)
+- <img src="https://api.iconify.design/lucide/wrench.svg?color=%23C6FF3D" width="14" height="14" align="absmiddle" /> Currently building **Outpost** alongside **Centra** (cross-platform finance tracker)
 - <img src="https://api.iconify.design/lucide/users.svg?color=%2322D3EE" width="14" height="14" align="absmiddle" /> Serving as **Publicity & IT Secretary** at **Varendra University Programming Club (VUPC)**
 - <img src="https://api.iconify.design/lucide/orbit.svg?color=%23C6FF3D" width="14" height="14" align="absmiddle" /> Led a 6-member team in the **NASA Space Apps Challenge** building **TerraMatch**
 - <img src="https://api.iconify.design/lucide/trophy.svg?color=%2322D3EE" width="14" height="14" align="absmiddle" /> Competing on **Codeforces** (`md_iqbal_hasan_`) & regional contests with **Team OG_Nexus**
-- <img src="https://api.iconify.design/lucide/code-2.svg?color=%23C6FF3D" width="14" height="14" align="absmiddle" /> Working with **Next.js, React, TypeScript, Flutter, Python, Supabase & Prisma**
-- <img src="https://api.iconify.design/lucide/cpu.svg?color=%2322D3EE" width="14" height="14" align="absmiddle" /> Prototyping embedded AI hardware with **ESP32, Arduino Nano & I2S audio**
-- <img src="https://api.iconify.design/lucide/book-open.svg?color=%23C6FF3D" width="14" height="14" align="absmiddle" /> Deepening **C++ algorithms, systems architecture & local ML inference**
-- <img src="https://api.iconify.design/lucide/sparkles.svg?color=%2322D3EE" width="14" height="14" align="absmiddle" /> Off-screen: Shooting deep-sky **astrophotography** — star trails & lunar cycles
-- <img src="https://api.iconify.design/lucide/mail.svg?color=%23C6FF3D" width="14" height="14" align="absmiddle" /> Reach me at [mdiqbalhasan.dev@gmail.com](mailto:mdiqbalhasan.dev@gmail.com)
 
 <br clear="right" />
 
@@ -48,7 +53,7 @@ I'm **Md. Iqbal Hasan**, also known as **Shanto** — a Computer Science & Engin
 <h2><img src="https://api.iconify.design/lucide/globe.svg?color=%23C6FF3D" width="20" height="20" align="absmiddle" />&nbsp; Connect With Me</h2>
 
 <div align="center">
-  <a href="https://iqbalhassan-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-iqbalhassan--portfolio.netlify.app-09090B?style=for-the-badge&logo=netlify&logoColor=C6FF3D" alt="Portfolio" /></a>
+  <a href="https://iqbalhasan-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-iqbalhasan--portfolio.netlify.app-09090B?style=for-the-badge&logo=netlify&logoColor=C6FF3D" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/md-iqbal-hasan-7343b6406/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://codeforces.com/profile/md_iqbal_hasan_"><img src="https://img.shields.io/badge/Codeforces-md__iqbal__hasan__-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
   <a href="https://www.facebook.com/iqbal.hasan.shantoo"><img src="https://img.shields.io/badge/Facebook-iqbal.hasan.shantoo-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
@@ -80,10 +85,10 @@ I'm **Md. Iqbal Hasan**, also known as **Shanto** — a Computer Science & Engin
 
 ```text
 AI & Desktop Utilities                 Web & Fintech Platforms
- ├── Offline macOS dictation (Spokn)    ├── Cross-platform expense tracker (Centra)
- ├── Local MLX Whisper inference        ├── NASA Space Apps analog finder (TerraMatch)
- ├── Voice-reactive native UI           ├── Official club web portal (VUPC)
- └── Zero-cloud privacy workflows       └── Supabase, Prisma & Next.js backends
+ ├── Offline macOS dictation (Spokn)    ├── Active development (Outpost)
+ ├── Local MLX Whisper inference        ├── Cross-platform expense tracker (Centra)
+ ├── Voice-reactive native UI           ├── NASA Space Apps analog finder (TerraMatch)
+ └── Zero-cloud privacy workflows       └── Official club web portal (VUPC)
 
 Embedded & Smart Hardware              Competitive Programming & Community
  ├── Sign-to-speech wearable            ├── Algorithmic contests on Codeforces
@@ -170,7 +175,7 @@ CSE @ VU ── Started B.Sc. in Computer Science & Engineering at Varendra Univ
   ├── Founded Nexus & launched Centra across web and mobile platforms
   ├── Open-sourced Spokn for 100% offline Apple Silicon voice dictation
   │
-  NOW ───── Shipping Offline AI Tools × Cross-Platform Apps × Embedded Systems
+  NOW ───── Building Outpost × Shipping Offline AI Tools × Embedded Systems
 ```
 
 ---
@@ -183,7 +188,8 @@ const shanto = {
   company: "Nexus",
   location: "Rajshahi, Bangladesh",
   roles: ["CSE Undergrad", "Full-Stack Developer", "VUPC Publicity & IT Secretary"],
-  building: ["Spokn", "Centra", "TerraMatch", "EqualVoice"],
+  building: ["Outpost", "Centra", "TerraMatch", "EqualVoice"],
+  shipped: ["Spokn", "VUPC Official Web"],
   offScreen: "Night-sky astrophotography — star trails & lunar cycles",
   philosophy: "Build fast, keep it clean, ship real tools.",
   openToCollaborate: true,
@@ -225,5 +231,5 @@ const shanto = {
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:083344,50:1B2E0D,100:09090B&height=110&section=footer" alt="Footer Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:111827,100:09090B&height=110&section=footer" alt="Footer Banner" />
 </div>
